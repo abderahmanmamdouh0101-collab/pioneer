@@ -1,0 +1,26 @@
+
+{
+  "sales": [
+    { "id": "1", "name": "أحمد محمد", "checkInTime": "08:30 AM", "checkOutTime": "05:00 PM", "calls": 45, "meetings": 4, "deals": 1, "revenue": 1500000, "requests": 12, "leadsToday": 5, "dailyDrink": "قهوة سادة", "baseSalary": 8000, "earnedCommission": 15000 },
+    { "id": "2", "name": "سارة خالد", "checkInTime": "08:45 AM", "checkOutTime": "05:30 PM", "calls": 38, "meetings": 6, "deals": 2, "revenue": 3200000, "requests": 15, "leadsToday": 8, "dailyDrink": "شاي أخضر", "baseSalary": 7500, "earnedCommission": 32000 }
+  ],
+  "marketing": [
+    { "id": "c1", "name": "التجمع الخامس - كمبوند زيد", "platform": "Facebook", "totalSpend": 50000, "todaySpend": 1200, "totalLeads": 450, "todayLeads": 15, "totalQualifiedLeads": 85, "todayQualifiedLeads": 4, "meetings": 25, "salesCount": 5, "reservations": 8, "startDate": "2024-01-10" },
+    { "id": "c2", "name": "العاصمة الإدارية - مكاتب", "platform": "Google", "totalSpend": 75000, "todaySpend": 2500, "totalLeads": 320, "todayLeads": 10, "totalQualifiedLeads": 110, "todayQualifiedLeads": 6, "meetings": 40, "salesCount": 12, "reservations": 15, "startDate": "2024-02-01" }
+  ],
+  "finance": {
+    "cashInHand": 4200000,
+    "externalCollections": [
+      { "id": "1", "developerName": "إعمار مصر", "amount": 1500000, "collectionDate": "2024-06-15" },
+      { "id": "2", "developerName": "نيو جيزة", "amount": 850000, "collectionDate": "2024-07-01" },
+      { "id": "3", "developerName": "سوديك", "amount": 1200000, "collectionDate": "2024-06-20" }
+    ],
+    "expenses": [
+      { "id": "e1", "category": "مرتبات", "amount": 450000, "details": "إجمالي مرتبات شهر مايو" },
+      { "id": "e2", "category": "تسويق", "amount": 120000, "details": "حملات فيسبوك وجوجل" },
+      { "id": "e3", "category": "إيجار", "amount": 85000, "details": "مقر التجمع الخامس" },
+      { "id": "e4", "category": "فواتير (كهرباء/مياه)", "amount": 12500, "details": "استهلاك الشهر الحالي" },
+      { "id": "e5", "category": "بوفيه (أوفيس)", "amount": 8000, "details": "مستلزمات البوفيه" }
+    ]
+  }
+}
